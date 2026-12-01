@@ -1,0 +1,63 @@
+Maryland IA1 Lesson Shell Creation - Resource IDs
+Created: 2026-12-01
+=================================================
+
+Row 13: IA1.1 Lesson 11 - Rigid Transformations and Congruence
+  Lesson Plan: 1488894
+  DSTS: 1488895
+  Cool-down: 1488899
+  Practice Problems: 1488903
+
+Row 24: IA1.2 Lesson 1 - Parallel Lines and Angle Pairs ✅
+  Lesson Plan: 1488908
+  DSTS: 1488912
+  Cool-down: 1488915
+  Practice Problems: 1488920
+
+Row 34: IA1.2 Lesson 11 - Hypotenuse-Leg and Angle-Angle-Side ✅
+  Lesson Plan: 1488921
+  DSTS: 1488925
+  Cool-down: 1488926
+  Practice Problems: 1488928
+
+Row 81: IA1.5 Lesson 10 - Parallelograms on the Plane ✅
+  Lesson Plan: 1488932
+  DSTS: 1488933
+  Cool-down: 1488935
+  Practice Problems: 1488938
+
+Row 87: IA1.6 Lesson 4 - Random Sampling and its Representativeness ✅
+  Lesson Plan: 1488940
+  DSTS: 1488941
+  Cool-down: 1488943
+  Practice Problems: 1488944
+
+Row 94: IA1.6 Lesson 10 - Designing a Statistical Investigation ✅
+  Lesson Plan: 1488945
+  DSTS: 1488946
+  Cool-down: 1488947
+  Practice Problems: 1488948
+
+Row 128: IA1.9 Lesson 3 - Solving Exponential Equations ✅
+  Lesson Plan: 1488951
+  DSTS: 1488953
+  Cool-down: 1488956
+  Practice Problems: 1488957
+
+Row 140: IA1.9 Lesson 14 - Shifting exponential functions ✅
+  Lesson Plan: 1488966
+  DSTS: 1488967
+  Cool-down: 1488969
+  Practice Problems: 1488972
+
+Row 149: IA1.9 Lesson 21 - Systems with Exponentials ✅
+  Lesson Plan: 1488974
+  DSTS: 1488976
+  Cool-down: 1488978
+  Practice Problems: 1488980
+
+Row 119: IA1.8 Lesson 15 - Vertical and Horizontal Shifts ✅
+  Lesson Plan: 1488994
+  DSTS: 1488995
+  Cool-down: 1488999
+  Practice Problems: 1489007
